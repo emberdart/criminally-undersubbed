@@ -22,12 +22,10 @@ let cabalPkgs = [
 mkShell rec {
     packages = [
         haskell.compiler.ghc914
-        pcre.dev
         cabal-install
         # krank
         # pkg-config
         zlib.dev
-        # pcre.dev
     ];
     shellHook = ''
         cabal update >/dev/null
